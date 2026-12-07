@@ -1,6 +1,6 @@
 # Alpha documentation Geist rollout
 
-This site is the Mintlify-hosted `docs.alpha.ac`, owned by `wolfepereira/docs`. Keep its existing navigation and approved MDX content. `alpha-tokens.css` and the licensed Geist Sans/Mono assets are SHA-256-pinned projections of platform `@alpha/design-system` 1.0.0. Mintlify owns the search, navigation and interactive API components; `custom.css` adapts their type, code, controls and focus without introducing a second framework. Pixel and Tiempos are deliberately absent from reference documentation.
+This site is the Mintlify-hosted `docs.alpha.ac`, owned by `Alpha-Gov/docs`. Keep its existing navigation and approved MDX content. `alpha-tokens.css` and the licensed Geist Sans/Mono assets are SHA-256-pinned projections of platform `@alpha/design-system` 1.0.0. Mintlify owns the search, navigation and interactive API components; `custom.css` adapts their type, code, controls and focus without introducing a second framework. Pixel and Tiempos are deliberately absent from reference documentation.
 
 Mintlify's root CSS integration is documented at https://www.mintlify.com/docs/customize/custom-scripts. Brand bases remain exact in the shared tokens. Configuration uses the darker semantic blue for readable links; light appearance accents use its dark contrast-tested counterpart. Provider-generated widgets still need rendered preview verification.
 
