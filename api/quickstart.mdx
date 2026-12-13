@@ -1,110 +1,31 @@
 ---
 title: "Quickstart"
-description: "Get your Alpha Data API key and make your first governance query in 5 minutes."
+description: "Retrieve a public Alpha Registry record without a key and learn when approved access is required."
 ---
 
-## Get Your API Key
+## Retrieve a public company record
 
-1. Go to [alpha.ac/settings/api](https://alpha.ac/settings/api)
-2. Click **Generate API Key**
-3. Copy the key (it will only be shown once)
-4. Store it securely. Never expose it in client-side code.
+No account or API key is required for this example. Retrieve HP Inc. from the public Registry.
 
-<Warning>
-API keys are hashed with SHA-256 before storage. Alpha cannot retrieve your key if lost. Generate a new one if needed.
-</Warning>
-
-## API Tiers
-
-| Tier | Rate Limit | Batch Size | Assessed Access | Price |
-|------|-----------|------------|-----------------|-------|
-| Research | 1,000 calls/day | 50 | No | Free |
-| Professional | 10,000 calls/day | 200 | No | $500/mo |
-| Enterprise | Unlimited | 500 | Yes | $2,500/mo |
-| Institutional | Unlimited | 500 | Yes + Signal Feed | Custom |
-
-## Make Your First Request
-
-<CodeGroup>
-
-```bash cURL
-curl -H "Authorization: Bearer YOUR_API_KEY" \
-  https://api.alpha.ac/functions/v1/api-gateway/v1/ratings/AAPL
+```bash
+curl --fail --silent --show-error 'https://www.alpha.ac/api/public/companies/hp-inc'
 ```
 
-```python Python
-import requests
+Check `identity.display_name` against the [HP Inc. record](https://registry.alpha.ac/companies/hp-inc).
+Follow `canonical_url` to inspect the human-readable record. Review `last_reviewed_on` and the source evidence before citing a claim.
+A missing field means information is unavailable. Public retrieval does not grant redistribution or model training rights.
 
-headers = {"Authorization": "Bearer YOUR_API_KEY"}
-response = requests.get(
-    "https://api.alpha.ac/functions/v1/api-gateway/v1/ratings/AAPL",
-    headers=headers,
-)
-data = response.json()
+## Find another record
 
-print(f"Grade: {data['rating']['grade']}")
-print(f"Tier: {data['rating']['tier']}")
-print(f"Trajectory: {data['rating']['trajectory']}")
-```
+Search the [public entity index](https://registry.alpha.ac/api/public/entities?limit=2&q=hp-inc).
+Match the intended organization by identity and follow its published representation links.
+Use the [OpenAPI description](https://www.alpha.ac/openapi.json) to identify public operations.
 
-```typescript TypeScript
-const response = await fetch(
-  "https://api.alpha.ac/functions/v1/api-gateway/v1/ratings/AAPL",
-  {
-    headers: { Authorization: "Bearer YOUR_API_KEY" },
-  }
-);
-const data = await response.json();
+## Approved access
 
-console.log(`Grade: ${data.rating.grade}`);
-console.log(`Tier: ${data.rating.tier}`);
-```
+Authenticated API operations and premium MCP capabilities require an approved entitlement.
+There is no self-issued key or self-service sandbox. [Request access](https://www.alpha.ac/contact)
+or check the [access policy](https://www.alpha.ac/products/access) for commercial terms.
+Keep credentials on the server.
 
-</CodeGroup>
-
-## Response
-
-```json
-{
-  "ticker": "AAPL",
-  "company_name": "Apple Inc.",
-  "exchange": "NASDAQ",
-  "sector": "Technology",
-  "rating": {
-    "grade": "BBB",
-    "tier": "Governance-Ready",
-    "score": 72.4,
-    "trajectory": "Advancing",
-    "watch": null,
-    "confidence": "medium",
-    "rating_type": "public",
-    "is_assessed": false,
-    "maturity_level": 3
-  },
-  "dimensions": [
-    { "number": 1, "name": "Leadership & Accountability", "score": 7.2, "weight": 0.10, "confidence": "medium" },
-    { "number": 2, "name": "AI Safety & Robustness", "score": 6.8, "weight": 0.12, "confidence": "medium" }
-  ],
-  "methodology_version": "2.0",
-  "alpha_standard_signature": "sha256:abc123...",
-  "rated_at": "2026-03-15T00:00:00Z",
-  "updated_at": "2026-04-01T12:00:00Z"
-}
-```
-
-## What's Next
-
-<CardGroup cols={2}>
-  <Card title="Ratings API" icon="/icons/chart-column.svg" href="/api/ratings">
-    Look up governance ratings by ticker
-  </Card>
-  <Card title="Signal Feed" icon="/icons/radio.svg" href="/api/signals">
-    Stream governance signals in real-time
-  </Card>
-  <Card title="Batch Queries" icon="/icons/layers.svg" href="/api/batch">
-    Query multiple companies at once
-  </Card>
-  <Card title="Webhooks" icon="/icons/bell.svg" href="/api/webhooks">
-    Get notified on rating changes
-  </Card>
-</CardGroup>
+[Gateway reference](/api/overview) · [Alpha MCP](https://www.alpha.ac/mcp) · [Machine-readable access rules](https://www.alpha.ac/api/public/auth-capabilities)
