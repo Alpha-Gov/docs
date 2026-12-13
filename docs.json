@@ -1,0 +1,132 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "mint",
+  "name": "Alpha Documentation",
+  "colors": {
+    "primary": "#0057B8",
+    "light": "#67B8FF",
+    "dark": "#0057B8"
+  },
+  "favicon": {
+    "light": "/images/favicon-light.svg",
+    "dark": "/images/favicon-dark.svg"
+  },
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Reference",
+            "pages": [
+              "glossary"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Methodology",
+        "groups": [
+          {
+            "group": "Methodology",
+            "pages": [
+              "methodology/overview",
+              "methodology/alpha-standard",
+              "methodology/dimensions",
+              "methodology/rubric",
+              "methodology/rating-scale",
+              "methodology/profiles",
+              "methodology/committee-mapping",
+              "methodology/integrity-screen"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "API Reference",
+            "pages": [
+              "api/overview",
+              "api/quickstart",
+              "api/ratings",
+              "api/signals",
+              "api/attestation",
+              "api/webhooks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Intelligence Suite",
+        "groups": [
+          {
+            "group": "Intelligence Suite",
+            "pages": [
+              "intelligence-suite/agr",
+              "intelligence-suite/gmi",
+              "intelligence-suite/agiq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Certification",
+        "groups": [
+          {
+            "group": "Certification",
+            "pages": [
+              "certification/acd-ai",
+              "certification/ace-ai",
+              "certification/assessment-guide",
+              "certification/recertification"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "logo": {
+    "light": "/images/logo-black.png",
+    "dark": "/images/logo-white.png"
+  },
+  "navbar": {
+    "links": [
+      {
+        "label": "Platform",
+        "href": "https://www.alpha.ac/platform"
+      },
+      {
+        "label": "Institute",
+        "href": "https://institute.alpha.ac/"
+      },
+      {
+        "label": "Council",
+        "href": "https://council.alpha.ac/"
+      },
+      {
+        "label": "Events",
+        "href": "https://www.alpha.ac/events"
+      },
+      {
+        "label": "Company",
+        "href": "https://www.alpha.ac/company"
+      }
+    ],
+    "primary": {
+      "type": "button",
+      "label": "Account",
+      "href": "https://www.alpha.ac/account"
+    }
+  },
+  "footer": {
+    "socials": {
+      "linkedin": "https://www.linkedin.com/company/alpha-ac",
+      "twitter": "https://x.com/alphagovernance"
+    }
+  },
+  "icons": {
+    "library": "lucide"
+  }
+}
