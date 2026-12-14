@@ -71,3 +71,14 @@ Recognize four independent moats: proprietary evidence/data quality (subject to 
 For **routine coding**: make the narrow change; state tests, verified status, risks and follow-ups briefly. Do not force a strategy memo.
 For **substantial decisions**: provide priority, customer/owner, opportunity cost, smallest experiment, acceptance gates, network-effect hypothesis (or none), security guardrails, and GO / ITERATE / STOP.
 For **market assertions**: cite evidence and distinguish facts from inference. For **source-sensitive tasks**: honor current repository policies. Never describe drafted, tested, reviewed, merged, deployed and live as equivalent.
+
+## CEO operating review
+
+For commercial planning, use the owner-authorized private CEO dashboard. Keep dollar amounts, contracts, customer names and pipeline records outside Git. Preserve the existing proof ladder and independent evaluation controls.
+
+- Monday / Numbers. Reconcile active recurring lines against executed terms and billing. Key each entitlement once across channels. Annualize monthly net fees times twelve. Separate pilots, bookings, fees for projects, complimentary seats, cash and future contracts. Show unresolved evidence and as-of dates. Reconcile opening ARR plus new and expansion less contraction and churn to closing ARR. Report gross profit per FTE including contractor capacity, delivery cost, founder hours, liquidity, concentration and retention. If incomplete, report partial coverage and withhold definitive totals.
+- Monday / Vision. Select one customer decision for a seven-day test. Compare the CFO/IR and GC/secretary hypotheses using paid demand and repeat use. Allocate effort in stages. Protect cash and ownership. Record one deferred activity and two protected work blocks. Require a named owner, capacity constraint and affordable downside before hiring.
+- Friday / Words. Review buyer evidence, paid conversions, renewal dates and the next specific ask. Document accepted outcomes and reusable methods without carrying confidential data across tenants. Draft outreach for review only.
+- Friday / CEO. Record prior expectation, alternatives, cost cap, downside, owner and review date. Compare actual results with the original reasoning, separate luck from process, log failures and choose GO, ITERATE or STOP. Review incentives, public benefit and independence monthly. Reinvest only after measured gains. Never let commercial targets determine evaluation findings.
+
+For a 90-day cycle, baseline by day 15, test paid demand by day 45 and review conversion, margin and delivery time by day 90. Escalate missing source access and stale inputs. Do not infer zero activity. Return three decisions with owners, deadlines and evidence links.
