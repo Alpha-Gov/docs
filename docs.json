@@ -3,9 +3,9 @@
   "theme": "mint",
   "name": "Alpha Documentation",
   "colors": {
-    "primary": "#0057B8",
-    "light": "#67B8FF",
-    "dark": "#0057B8"
+    "primary": "#0072FB",
+    "light": "#4A88F5",
+    "dark": "#0A55CD"
   },
   "favicon": {
     "light": "/images/favicon-light.svg",
@@ -130,5 +130,16 @@
   },
   "icons": {
     "library": "lucide"
+  },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0A0A0A"
+    },
+    "decoration": "none"
+  },
+  "appearance": {
+    "default": "system",
+    "strict": false
   }
 }
