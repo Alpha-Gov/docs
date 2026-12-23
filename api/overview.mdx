@@ -1,6 +1,6 @@
 ---
 title: "Alpha Data API"
-description: "Programmatic access to Alpha Governance Ratings, signals, and compliance attestation."
+description: "Programmatic access to Alpha Governance Ratings and signals."
 ---
 
 <Note>Reference material. Confirm current availability, limits and eligibility with [Alpha](https://www.alpha.ac/contact) before relying on examples or benefits. Examples are illustrative.</Note>
@@ -9,11 +9,9 @@ The Alpha Data API provides programmatic access to governance intelligence for i
 
 For a public company or person lookup, [start without a key](/api/quickstart).
 
-## Approved gateway base URL
+## Gateway paths
 
-```
-https://api.alpha.ac/functions/v1/api-gateway/v1
-```
+Use the origin and gateway prefix supplied with your approved access. Append each path below once, including `/v1`.
 
 ## Authentication
 
@@ -37,10 +35,7 @@ Authorization: Bearer YOUR_API_KEY
     **GET** `/v1/signals/{ticker}` - Company signals
     **GET** `/v1/signals/feed` - Delta stream
   </Card>
-  <Card title="Attestation" icon="/icons/shield-check.svg" href="/api/attestation">
-    **POST** `/v1/attestation` - Run compliance check
-    **GET** `/v1/attestation/history/{id}` - History
-  </Card>
+
   <Card title="Webhooks" icon="/icons/bell.svg" href="/api/webhooks">
     **POST** `/v1/webhooks` - Subscribe to events
     **DELETE** `/v1/webhooks/{id}` - Unsubscribe
@@ -64,14 +59,14 @@ All responses return JSON with consistent structure:
 {
   "ticker": "AAPL",
   "company_name": "Apple Inc.",
-  "rating": { ... },
+  "rating": { "grade": "BBB", "score": 72.4 },
   "methodology_version": "2.0",
   "methodology_url": "https://www.alpha.ac/methodology",
   "limitations_disclosure": "Alpha Governance Ratings are based on publicly available evidence and proprietary signal analysis. They represent Alpha's independent assessment and are not guarantees of future governance performance."
 }
 ```
 
-Every rating response includes `methodology_url` and `limitations_disclosure` for regulatory compliance.
+Preserve the methodology URL and limitations when displaying a rating.
 
 ## Rate Limiting
 
@@ -99,7 +94,7 @@ Rating data is refreshed on a rolling basis. Use `If-None-Match` headers to redu
 
 ## SDKs
 
-Official SDKs are coming soon. In the meantime, the API follows RESTful conventions with JSON responses that work with any HTTP client.
+The API follows RESTful conventions with JSON responses that work with any HTTP client.
 
 ## Support
 
