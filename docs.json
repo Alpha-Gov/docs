@@ -27,6 +27,19 @@
         ]
       },
       {
+        "tab": "Alpha Evals",
+        "groups": [
+          {
+            "group": "Ratings and readiness",
+            "pages": [
+              "intelligence-suite/agr",
+              "intelligence-suite/gmi",
+              "intelligence-suite/agiq"
+            ]
+          }
+        ]
+      },
+      {
         "tab": "Methodology",
         "groups": [
           {
@@ -45,7 +58,7 @@
         ]
       },
       {
-        "tab": "API Reference",
+        "tab": "Alpha Data API",
         "groups": [
           {
             "group": "API Reference",
@@ -61,20 +74,7 @@
         ]
       },
       {
-        "tab": "Intelligence Suite",
-        "groups": [
-          {
-            "group": "Intelligence Suite",
-            "pages": [
-              "intelligence-suite/agr",
-              "intelligence-suite/gmi",
-              "intelligence-suite/agiq"
-            ]
-          }
-        ]
-      },
-      {
-        "tab": "Certification",
+        "tab": "Credentials",
         "groups": [
           {
             "group": "Certification",

@@ -43,21 +43,3 @@ svg.lucide { stroke-width: 1.75; fill: none; }
 #navbar a[href="https://www.alpha.ac/account"]:active { background-color: var(--ds-action-active); }
 #content-area :is(th,td) { border-bottom: 1px solid var(--ds-border); padding: 8px 12px; }
 #content-area th { background: var(--ds-surface); }
-
-/* Decorative landing strip only. Keep the Apex clear of the grid. */
-.alpha-apex-field {
-  --rule: color-mix(in srgb, var(--ds-text) 10%, transparent);
-  height: 96px;
-  margin-block: 16px 24px;
-  background:
-    var(--apex, url("/images/favicon-light.svg")) center / 44px auto no-repeat,
-    linear-gradient(var(--ds-background) 0 0) center / 88px 80px no-repeat,
-    repeating-linear-gradient(60deg, var(--rule) 0 1px, transparent 1px 24px),
-    repeating-linear-gradient(-60deg, var(--rule) 0 1px, transparent 1px 24px),
-    repeating-linear-gradient(0deg, var(--rule) 0 1px, transparent 1px 24px);
-  background-size: 44px auto, 88px 80px, 27.712813px 48px, 27.712813px 48px, 27.712813px 48px;
-  background-position: center;
-}
-.dark .alpha-apex-field, [data-theme="dark"] .alpha-apex-field {
-  --apex: url("/images/favicon-dark.svg");
-}
