@@ -1,15 +1,15 @@
 /* Alpha x Geist 1.0.0. Canonical source: alpha-platform/packages/design-system.
    Brand bases are immutable. Semantic roles may change with the theme. */
 :root {
-  --ds-brand-blue: #2499ff;
+  --ds-brand-blue: #0072fb;
   --alpha-blue: var(--ds-brand-blue);
-  --ds-brand-burgundy: #490214;
+  --ds-brand-burgundy: #800020;
   --alpha-burgundy: var(--ds-brand-burgundy);
-  --ds-brand-yellow: #ffd016;
+  --ds-brand-yellow: #f7c11d;
   --alpha-yellow: var(--ds-brand-yellow);
-  --ds-brand-grey: #8a8d94;
+  --ds-brand-grey: #8f9395;
   --alpha-grey: var(--ds-brand-grey);
-  --ds-brand-charcoal: #434543;
+  --ds-brand-charcoal: #1d2124;
   --alpha-charcoal: var(--ds-brand-charcoal);
   --ds-font-ui: "Alpha Geist", Arial, sans-serif;
   --ds-font-data: "Alpha Geist Mono", ui-monospace, monospace;
@@ -19,20 +19,20 @@
   --ds-background: #ffffff;
   --ds-surface: #fafafa;
   --ds-surface-hover: #f0f0f0;
-  --ds-text: #171717;
+  --ds-text: #0a0a0a;
   --ds-text-secondary: #555555;
   --ds-text-tertiary: #666666;
   --ds-border: #e2e2e2;
   --ds-control-border: #858585;
-  --ds-action-bg: #2499ff;
-  --ds-action-fg: #000000;
-  --ds-action-hover: #67b8ff;
-  --ds-action-active: #8dcbff;
-  --ds-link: #0057b8;
-  --ds-focus: #0057b8;
+  --ds-action-bg: #1a6cf5;
+  --ds-action-fg: #ffffff;
+  --ds-action-hover: #015be3;
+  --ds-action-active: #0a55cd;
+  --ds-link: #0a55cd;
+  --ds-focus: #0a55cd;
   --ds-selected-bg: #e8f3ff;
   --ds-selected-fg: #004b99;
-  --ds-institution: #490214;
+  --ds-institution: #800020;
   --ds-institution-surface: #faf5f6;
   --ds-disabled-bg: #eeeeee;
   --ds-disabled-fg: #666666;
@@ -42,7 +42,7 @@
   --ds-caution-bg: #fff8e6;
   --ds-error: #b42318;
   --ds-error-bg: #fff0ef;
-  --ds-info: #0057b8;
+  --ds-info: #0a55cd;
   --ds-info-bg: #edf5ff;
   --ds-container: 1200px;
   --ds-reading-width: 70ch;
@@ -55,24 +55,24 @@
   --ds-space-8: 32px;
   --ds-space-12: 48px;
   --ds-space-16: 64px;
-  --ds-radius-control: 6px;
-  --ds-radius-panel: 8px;
+  --ds-radius-control: 4px;
+  --ds-radius-panel: 0px;
   --ds-duration: 150ms;
-  --ds-shadow-menu: 0 8px 24px rgb(0 0 0 / 0.1);
+  --ds-shadow-menu: none;
 }
 :root[data-theme="dark"],
 :root.dark,
 .dark {
   --ds-background: #0a0a0a;
-  --ds-surface: #171717;
+  --ds-surface: #1d2124;
   --ds-surface-hover: #242424;
   --ds-text: #ededed;
   --ds-text-secondary: #b4b4b4;
   --ds-text-tertiary: #a1a1a1;
   --ds-border: #383838;
   --ds-control-border: #777777;
-  --ds-link: #67b8ff;
-  --ds-focus: #67b8ff;
+  --ds-link: #4a88f5;
+  --ds-focus: #4a88f5;
   --ds-selected-bg: #102c46;
   --ds-selected-fg: #9ed1ff;
   --ds-institution: #f0b6c6;
