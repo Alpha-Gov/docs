@@ -14,12 +14,14 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Documentation",
+        "tab": "Get Started",
         "groups": [
           {
-            "group": "Reference",
+            "group": "Alpha Governance",
             "pages": [
-              "glossary"
+              "introduction",
+              "glossary",
+              "developers"
             ]
           }
         ]

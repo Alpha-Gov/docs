@@ -3,6 +3,8 @@ title: "Ratings API"
 description: "Query Alpha Governance Ratings for any company in our coverage universe."
 ---
 
+<Note>Reference material. Confirm current availability, limits and eligibility with [Alpha](https://www.alpha.ac/contact) before relying on examples or benefits. Examples are illustrative.</Note>
+
 ## Get Rating by Ticker
 
 <ParamField path="ticker" type="string" required>
@@ -25,13 +27,13 @@ Returns the current Alpha Governance Rating for the specified company, including
 | `sector` | string | Industry sector |
 | `rating.grade` | string | Letter grade: AAA through D, or NR |
 | `rating.tier` | string | Leaders, Governance-Ready, Developing, Laggards, Disqualified |
-| `rating.score` | number | Composite score 0-100 (enterprise/institutional only) |
+| `rating.score` | number | Composite score 0-100 |
 | `rating.trajectory` | string | Advancing, Stable, or Declining |
 | `rating.watch` | string | positive_watch, negative_watch, or null |
 | `rating.confidence` | string | high, medium, or low |
 | `rating.rating_type` | string | "public" (independent) or "assessed" (engaged) |
 | `rating.is_assessed` | boolean | Whether company has a full Assessed Rating |
-| `dimensions` | array | D1-D12 dimension scores (enterprise/institutional only) |
+| `dimensions` | array | D1-D12 dimension scores |
 | `methodology_version` | string | Current methodology version |
 | `rated_at` | string | ISO 8601 date of last rating |
 
@@ -50,26 +52,12 @@ Each dimension object:
 ```
 
 <Note>
-Dimension scores are only available on Enterprise and Institutional tiers. Research and Professional tiers receive the top-level grade and tier only.
+Confirm dimension access under your agreement.
 </Note>
 
 ### Alpha Governance Scale
 
-| Grade | Tier | Score Range |
-|-------|------|-------------|
-| AAA | Leaders | 90-100 |
-| AA | Leaders | 85-89 |
-| A | Leaders | 80-84 |
-| BBB | Governance-Ready | 70-79 |
-| BB | Governance-Ready | 60-69 |
-| B | Developing | 50-59 |
-| CCC | Developing | 40-49 |
-| CC | Laggards | 30-39 |
-| C | Laggards | 20-29 |
-| D | Disqualified | 0-19 |
-| NR | Not Rated | n/a |
-
----
+See the [methodology rating scale](/methodology/rating-scale) and [evidence requirements](/methodology/rubric).
 
 ## Get Rating History
 
@@ -146,37 +134,6 @@ Query multiple companies in a single request. Maximum batch size depends on your
   "methodology_version": "2.0"
 }
 ```
-
----
-
-## Embeddable Rating Badge
-
-No API key required. Embed a governance rating badge on any webpage.
-
-```html
-<img src="https://api.alpha.ac/functions/v1/rating-badge/AAPL" alt="Alpha Governance Rating" />
-```
-
-### Parameters
-
-| Parameter | Values | Default | Description |
-|-----------|--------|---------|-------------|
-| `style` | `full`, `compact` | `full` | Badge layout |
-| `theme` | `dark`, `light` | `dark` | Color theme |
-
-### Examples
-
-Full badge:
-```
-https://api.alpha.ac/functions/v1/rating-badge/AAPL
-```
-
-Compact badge:
-```
-https://api.alpha.ac/functions/v1/rating-badge/AAPL?style=compact
-```
-
-Badges are cached for 24 hours via CDN and update automatically when ratings change.
 
 ---
 
