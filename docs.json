@@ -7,6 +7,16 @@
     "light": "#4A88F5",
     "dark": "#0A55CD"
   },
+  "background": {
+    "color": {
+      "light": "#FFFFFF",
+      "dark": "#0A0A0A"
+    }
+  },
+  "appearance": {
+    "default": "system",
+    "strict": false
+  },
   "favicon": {
     "light": "/images/favicon-light.svg",
     "dark": "/images/favicon-dark.svg"
@@ -130,15 +140,5 @@
   },
   "icons": {
     "library": "lucide"
-  },
-  "background": {
-    "color": {
-      "light": "#FFFFFF",
-      "dark": "#0A0A0A"
-    }
-  },
-  "appearance": {
-    "default": "system",
-    "strict": false
   }
 }
