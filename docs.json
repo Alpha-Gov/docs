@@ -135,8 +135,7 @@
     "color": {
       "light": "#FFFFFF",
       "dark": "#0A0A0A"
-    },
-    "decoration": "none"
+    }
   },
   "appearance": {
     "default": "system",

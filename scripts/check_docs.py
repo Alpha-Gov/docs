@@ -70,3 +70,5 @@ assert set(tables) == {"methodology/rating-scale", "methodology/rubric"}, tables
 scale = tables["methodology/rating-scale"]
 assert len(scale) == 10 and scale == tables["methodology/rubric"], tables
 print(len(pages), "pages reviewed")
+
+assert manifest.get("background", {}).get("decoration") in (None, "gradient", "grid", "windows"), "Unsupported Mintlify decoration"
