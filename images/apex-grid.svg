@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 102" role="img" aria-label="Alpha Apex">
+<defs><pattern id="grid" width="40" height="69.282" patternUnits="userSpaceOnUse" x="360" y="51"><path d="M0 0H40L0 69.282H40L0 0M0 34.641H40" fill="none" stroke="#8792a3" stroke-opacity=".36"/></pattern>
+<mask id="cut"><rect width="720" height="102" fill="white"/><path d="M310 51l25-43h50l25 43-25 43h-50Z"/></mask></defs>
+<rect width="720" height="102" fill="url(#grid)" mask="url(#cut)"/>
+<g transform="translate(334.134 28.596) scale(1.2)"><g fill="#0072fb">
+    <polygon points="21.56 0 0 37.34 6.17 37.34 21.56 10.68 36.95 37.34 43.11 37.34 21.56 0" />
+    <polygon
+      points="8.43 37.34 14.6 37.34 21.56 25.29 25.44 32.02 20.15 32.02 23.16 37.34 28.51 37.34 31.21 37.34 34.68 37.34 21.56 14.61 8.43 37.34"
+    />
+  </g></g></svg>

@@ -29,3 +29,17 @@ svg.lucide { stroke-width: 1.75; fill: none; }
 @media (min-width: 1024px) {
   #navbar .lg\:px-12 { padding-inline: 32px; }
 }
+
+#content-area :is(h1,h2,h3,h4) { font-weight: 600; }
+#content-area p { font-weight: 400; }
+#navbar nav, #sidebar { font-weight: 500; }
+#navbar a[href="https://www.alpha.ac/account"] {
+  background-color: var(--ds-action-bg);
+  color: var(--ds-action-fg);
+  border-radius: var(--ds-radius-control);
+  box-shadow: none;
+}
+#navbar a[href="https://www.alpha.ac/account"]:hover { background-color: var(--ds-action-hover); }
+#navbar a[href="https://www.alpha.ac/account"]:active { background-color: var(--ds-action-active); }
+#content-area :is(th,td) { border-bottom: 1px solid var(--ds-border); padding: 8px 12px; }
+#content-area th { background: var(--ds-surface); }
