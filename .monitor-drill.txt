@@ -1,1 +1,2 @@
 Temporary check only. Never merge.
+Verify the recovered tree against the base.
