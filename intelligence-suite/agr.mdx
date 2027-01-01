@@ -50,8 +50,10 @@ Every AGR output includes:
 
 ## API Access
 
+Set `ALPHA_API_KEY` in your environment before running this example.
+
 ```bash
-curl -H "Authorization: Bearer YOUR_API_KEY" \
+curl -H "Authorization: Bearer ${ALPHA_API_KEY:?Set ALPHA_API_KEY}" \
   https://api.alpha.ac/functions/v1/api-gateway/v1/ratings/AAPL
 ```
 
